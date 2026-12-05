@@ -143,4 +143,13 @@
     "enabled": true,
     "note": "Listed as live by third-party directory (Feeder, checked Sep 27 to Oct 13, 2026). Not yet fetched from a GitHub runner. Disabled by default, high volume."
   }
+  {
+  "name": "Hacker News (100+ points)",
+  "url": "https://hnrss.org/newest?points=100&count=50",
+  "category": "community",
+  "boost": 2,
+  "max_items": 5,
+  "enabled": true,
+  "note": "UNVERIFIED from a GitHub runner. Run --check-feeds. Community-ranked, lower trust than vendor research."
+}
 ]
