@@ -1,0 +1,165 @@
+{
+ "last_post_utc": "2026-12-05T17:05:19.321772+00:00",
+ "posted": {
+  "2026-11-21": {
+   "morning": "2026-11-21T16:05:38.237306+00:00",
+   "update": "superseded"
+  },
+  "2026-11-22": {
+   "morning": "2026-11-22T16:12:06.482604+00:00",
+   "update": "superseded"
+  },
+  "2026-11-23": {
+   "morning": "2026-11-23T20:05:16.022542+00:00",
+   "update": "superseded"
+  },
+  "2026-11-24": {
+   "morning": "2026-11-24T19:28:24.301640+00:00",
+   "update": "superseded"
+  },
+  "2026-11-25": {
+   "morning": "2026-11-25T18:37:04.005714+00:00",
+   "update": "superseded"
+  },
+  "2026-11-26": {
+   "morning": "2026-11-26T18:21:52.045363+00:00",
+   "update": "superseded"
+  },
+  "2026-11-27": {
+   "morning": "2026-11-27T18:06:04.689814+00:00",
+   "update": "superseded"
+  },
+  "2026-11-28": {
+   "morning": "2026-11-28T16:48:30.236480+00:00",
+   "update": "superseded"
+  },
+  "2026-11-29": {
+   "morning": "2026-11-29T16:54:05.854531+00:00",
+   "update": "superseded"
+  },
+  "2026-11-30": {
+   "morning": "2026-11-30T21:16:15.211152+00:00",
+   "update": "superseded"
+  },
+  "2026-12-01": {
+   "morning": "2026-12-02T05:41:37.634822+00:00",
+   "update": "superseded"
+  },
+  "2026-12-03": {
+   "morning": "2026-12-03T17:10:05.895272+00:00",
+   "update": "superseded"
+  },
+  "2026-12-04": {
+   "morning": "2026-12-04T16:54:25.264614+00:00",
+   "update": "superseded"
+  },
+  "2026-12-05": {
+   "morning": "2026-12-05T17:05:19.321772+00:00",
+   "update": "superseded"
+  }
+ },
+ "seen": {
+  "kev": {
+   "CVE-2023-25914": "2026-11-26",
+   "CVE-2023-25915": "2026-11-26",
+   "CVE-2025-41450": "2026-11-26",
+   "CVE-2025-42884": "2026-11-21",
+   "CVE-2026-103406": "2026-11-26",
+   "CVE-2026-120705": "2026-11-28",
+   "CVE-2026-123890": "2026-11-21",
+   "CVE-2026-125160": "2026-12-01",
+   "CVE-2026-129243": "2026-11-28",
+   "CVE-2026-129448": "2026-11-21",
+   "CVE-2026-131914": "2026-11-25",
+   "CVE-2026-132165": "2026-11-25",
+   "CVE-2026-132224": "2026-11-25",
+   "CVE-2026-133275": "2026-11-26",
+   "CVE-2026-133303": "2026-11-26",
+   "CVE-2026-133311": "2026-11-26",
+   "CVE-2026-133323": "2026-11-26",
+   "CVE-2026-133324": "2026-11-26",
+   "CVE-2026-133469": "2026-11-26",
+   "CVE-2026-133968": "2026-11-24",
+   "CVE-2026-134624": "2026-11-24",
+   "CVE-2026-136716": "2026-11-28",
+   "CVE-2026-139934": "2026-12-05",
+   "CVE-2026-61500": "2026-12-01",
+   "CVE-2026-76466": "2026-11-21",
+   "CVE-2026-80325": "2026-12-05",
+   "CVE-2026-80326": "2026-12-05",
+   "CVE-2026-87887": "2026-12-04"
+  },
+  "news": {
+   "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai": "2026-12-01",
+   "https://cyberscoop.com/ot-security-post-quantum-cryptography-op-ed": "2026-11-24",
+   "https://cyberscoop.com/uk-ncsc-ai-assisted-cyberattacks": "2026-11-24",
+   "https://github.com/cisco-talos/cognitive-artifact-intelligence-research-network/commit/38b3a02e439c8749b908b3eff297a2bbba358526": "2026-12-05",
+   "https://github.com/cisco-talos/cognitive-artifact-intelligence-research-network/commit/8cdd20b26e6468187f0e5fa421caaa20b3bfa4ef": "2026-12-05",
+   "https://industrialcyber.co/ai/artex-ai-framework-automates-cyberattacks-from-reconnaissance-to-privileged-access-microsoft-warns": "2026-11-30",
+   "https://industrialcyber.co/ai/swiss-italian-agencies-warn-of-escalating-ai-driven-attacks-as-autonomous-agents-compromise-organizations-critical-infrastructure": "2026-11-30",
+   "https://industrialcyber.co/cisa/cisa-flags-critical-vulnerabilities-in-danfoss-schneider-electric-and-automationdirect-industrial-products": "2026-11-27",
+   "https://industrialcyber.co/cisa/cisa-warns-agentic-offensive-frameworks-accelerate-cyber-intrusions-urging-stronger-defenses-across-critical-infrastructure": "2026-12-03",
+   "https://industrialcyber.co/critical-infrastructure/fdd-urges-us-congress-to-designate-space-systems-as-critical-infrastructure-sector-citing-cyber-and-counterspace-threats": "2026-11-26",
+   "https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats": "2026-12-04",
+   "https://industrialcyber.co/features/mythos-changes-the-clock-what-anthropics-cyber-capable-ai-models-mean-for-ot-critical-infrastructure-security": "2026-11-24",
+   "https://industrialcyber.co/news/emerson-databricks-target-it-ot-data-gap-through-native-integration-of-industrial-data-fabric-with-enterprise-ai-platform": "2026-11-24",
+   "https://industrialcyber.co/news/nie-networks-joins-encs-to-strengthen-ot-cybersecurity-as-northern-ireland-advances-2-2-billion-grid-modernization-program": "2026-12-03",
+   "https://industrialcyber.co/ransomware/cyberav3ngers-evolve-to-multi-vendor-ot-attacks-targeting-plc-logic-and-safety-controls-at-critical-infrastructure-sites": "2026-12-03",
+   "https://industrialcyber.co/ransomware/uk-plans-ransomware-payment-ban-across-public-sector-critical-infrastructure-mandatory-incident-reporting": "2026-12-04",
+   "https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure": "2026-11-30",
+   "https://industrialcyber.co/vendors/waterfall-cloudcomputing-and-msf-join-forces-to-protect-european-industrial-and-critical-infrastructure": "2026-12-01",
+   "https://journals.sagepub.com/doi/10.1177/10949968261487442": "2026-12-05",
+   "https://news.google.com/rss/articles/cbmi3afbvv95cuxocuz3buy5m1hfnetredfftxhfrvjabu9zevfbb2jzny1udwgyq0dutk5onzjyu3lqtgloymrgylyxam1vt1pmveqwbwjjmwyta1zqcdjcdmdvwvr2y1pou0jveud3axznbe1au05rz1dclv9ht29ryxzvbv9guzficlhzc3pny1bwwwjhrwznzkrgmfd6uzhuq3juu1joqktuwtl1cvlvtlq3n3nku1cwv0vjrg9dnwjeenqznvhuv25zsg91bg1jrljfru9fc3jdb0djclhize80ztg2": "2026-12-01",
+   "https://news.google.com/rss/articles/cbmi4gfbvv95cuxqd0w5qnzycxvoufjunuznoevvm3nfwf9udgiyv0vmrgdrm0g4u3fivk0ttmzgte5qmnpmswvwytyxsg45dvlwmefzsffxwxdmuw83nvlkchjirevhsjb1mupcvenptfjkbvpaq3dhmnrrtey3mmfmexbjqy1mzvkxs1r0rmzdm3hir3ftcwdln3hlqtvabglpbwn1q1nkt2lvc0tnww9zzednytuwaemxq2pxbnrlrtncatuzu19wu2d6zex3amlpvnvhsk90tmrrt1lhlxlybgmxatdtqm1sbzhn": "2026-11-28",
+   "https://news.google.com/rss/articles/cbmi6gfbvv95cuxnvufam280r1hkeupxuxb4tvm1t0duclgwzgn5mniydtdgt2iyx0zjcgpvdzvvr2hnvzzqvhk0yjfouuxmx2xpnerhcjmxwhvhb2hkbwh2zmtxvunimg9pwkpowfvmww04sugyvmt1ahrtnurfvnldveqxuw96s2hfvnj2n3a4awtmejj5d2dubmszqtb5sddynhr0ee5potrwmlp0nnfubzy2uwzhbetwaxlqrkz3qjuxbu5nym84c25uovn4eu9tyw1rmuvhue5wtercwedvtvu3me5nbkpzdeplodnutgn5z2fsae8bqvvfexfmue85buw1vnyzbnvuaxfseerimc1xzc1ncue4cde5zw9pmdvdodnyqxj3vk80cfhhuuo3ae1lqurcvnr0oen3qxvqowx4vkjrsmhoa3lfa3demwzmejk3ztqwes1rnmrpq3dyy0ndcuvouv9luhluefg3ruxmmwp6rvzays1wrm91zvfnslnpd2pqeufya3dwr1a4uwlcz0g1c085dja2q0zldhbudfd6deduq0debzd0ofp6tmpozvf5cettcev0evvztwpcsjvjs0lit2pmwvfmmwnsttdmt0hpcxo0uzbws0tfsuxpb00": "2026-12-05",
+   "https://news.google.com/rss/articles/cbmi8afbvv95cuxpb1fjyu1sdwmytjqxvxv3s1p2ckjuaw80a3vwam9ly0hzz194aflpshbrdu0ydzy5thpvvkddr3lurnr4qvpnb1lhmkdonmtvdmniuc1ovzzkukhtaux3eexiugracgo2vllkddrsrvjvam15cfr4qlhebgk0bwuzrkdlc040d0ldotndzw9mavm5zunkamnonev3rtz5rln6a3fizeo5a09tt3zzbtq5wknxvhpcx3kzb1bqynpntw5vzmmyztbfcg5ozy1panp0wi1py1p2mepzltv0elzlww84exj0ajzmxzvwcdzkrda": "2026-12-03",
+   "https://news.google.com/rss/articles/cbmibkfvx3lxtfbkywc3adjotvm3s0lztufadnnftgtbykfhchliafbhbmrduejev25ydlvrrnrywwfwcwh0elbmuvfcogdpnwpgtlzbtxbmovp2snhzqvp0dxkymmjzm09fazbbowfcoevuevzrc2jn": "2026-12-05",
+   "https://news.google.com/rss/articles/cbmidkfvx3lxte45vuv5zvhfdllbow9wrxrxdffnmlowntdeoe81aw1tvutwcfnox2k3vehabtnscwxwdkl1r3fpagtrqjcxazhrls1yrwvythztde5gsm9hzmljcdhimu5rcm4yu3uzn1l0utz2ng9xrjr2b3lxzhc": "2026-12-05",
+   "https://news.google.com/rss/articles/cbmijgfbvv95cuxom3jmuwhivejqr2hktjj4uflkt0c4rupdbhbwtknmtnvqt2ttnnjmwxfymnbvcna1amttb2tqaes3lujsztv6te1jumozskxvuvjrq0vintkxsl9ps3lhnxrnvvnerxdjcejwrg9xcm9odurrrfo0shd3anhwnxzudthjtjdnlwwxnc1nuzjn": "2026-12-01",
+   "https://news.google.com/rss/articles/cbmikgfbvv95cuxpvelizmr4mulmznbgshpeyll5q09om2pvcxvxwfrzbexbdl9wx3pnr2xeqndtvlbuwwnvy0jzzlrbsfndeuhly18xluhmunz4wkrua05rtv9rbny5unptnhixv0rnnk9stvplredjqxjhu1pdslzaws1qcum3zudtbi1mm281ajl5txflq09va096qq": "2026-12-05",
+   "https://news.google.com/rss/articles/cbmimafbvv95cuxoeva0cnz1uhfqtw5xekt3c1p1v2zna1o0af92ml9sedhnuku2wdvevuzudeg0umo4tjjyc05uty1pcu1za09dteg0c0hruuzjznrkejewyndeelmylxhwzvbac3bhzlfucmxgctawwvuwbk9mwdutx0r1nvjmttztbjizzdiyukplbfc2akj5vddcqtrrrmjxaq": "2026-11-23",
+   "https://news.google.com/rss/articles/cbmioafbvv95cuxqz0vqb2gwttyts1qxykzux0zsn3f1owg4nk84dndnvxdja1jxtglieeryz3uwdgzjz1riqtdiu1u5ehkxqk9oz09lx1bryvc1wgriu2zxzlk2celtyl9ox0s4t2vnqlhov0dyamrjuvpnttjxvdvmlxlwyv9lm0vozhdst096zvfvukjoqmtkujnrx3j3dnjqx1o0durqy3ew0gggaufvx3lxtfbnrvbvadbnni1lvdfirm5frmw3cxu5adg2tzh2d2dvd2nruldmawj4rhjndtb0zklnvehbn0htvtl4etfct05nt2vfugthvzvyzehtzldmwtzwsvnix05fszhpzwdcwe5xr3jqzelrwk1nmldunuwtexbhx0szru5kd2xpt3pluvvsqk5ca2rsm1ffcnd2cmpfwjr1rfbjcta": "2026-12-04",
+   "https://news.google.com/rss/articles/cbmisgjbvv95cuxqcflhzejkefjqq3azt205cwzumwritkpnskvlwfvoekxdcg1jdvvlnnbqd3n4bdd3djnad2u3vm5oowdoqjnoruzac0m1yi1tm0rba1njudhedwpmt1bdmfhydtrgwhvcu2dgzv9fqukznu5hnnbztm1aaxfxu1rrzc1yzwnouwxyathimtlaekffs0frwuv6rloxcexzqjr2ukrxrzlhnuowbzn1wezlt0fcthfsafrcduq2t2nrqm83v2tlzghqujqzc1itvgq0bkp6vdn0mjh2vkg2evnkbxhxbk9bodzyazrkz1dlywxnbuhjmg5ylwzit0lkde5srnvjze1awfprzm1wz2zav2jia1nrmwnttkfrnxvrc2hmwezvymt1mufsx1fnsxjqrue": "2026-11-29",
+   "https://news.google.com/rss/articles/cbmitgfbvv95cuxoz180axflaedqte9fcgzkbtlwx25psufztevus1fldkdismq3rtvucu1iau1wzs1dnlrfqmfzec1frzdlmxzjlxu5mwh0cvffbktwynz6azyweji3u0loodrzakpotwlcahdielfcc0drs1btrtfvqi1mytdqwwdinxv2luqws0jxb0ldclrudknir2xws1jtu2s2s1fjsexjadlhdlgxwvjkcu1va2rmr3jrxzj0udibuwfbvv95cuxoyuvfbkm2uvhxlxpmdkf3otltcv9usdrtuul6y1eyvm5rznnjlwhzutlnujnnsghtajzhamtuoffud2xkvehwzfvsdwfwzf8wek5fzutkb00tvddlefrtblbvnuczsxdwnnftchduoed2t1pyug9fr1fcz2l5anrzrhnxbjktrndynk5drld0sg1ncwkxq1flrgmwsk1qdhu4wdlbqlfpcvdjswzvytziafzot0hyzhpnm1nr": "2026-11-26",
+   "https://news.google.com/rss/articles/cbmiwwfbvv95cuxocjnzzklxu29uql9oajftvm1eofprevm5wvbqwu9xv1c2bfc3cedlyxqzvwhiouxoszexahf3s1u5dup6u1eyshngogg2wutznk1ou2w2emr5sxzhvtbtrkltwenfvgxttwtpyl9bemnic2lirnb6sc1wtzltu05esdj3whgym0zpqju2teths0hvauvrn1hnrxbswlzot2lkruf0ajk2ce9nn3homdaysvjkstzpx3rurmc2q00ythbhanfsacgbqvvfexfmtkhsbe13u01fm0flqxhedepdluc1rglta1zoztvlshvndjnhtk8xsje1ngroadgtmdixemlsbk05chn4qwdnm0jbtthwx2lvbw41bujcrm5lzkdnahhyemmyvwxlrxbcqtv3aml3nupwuhfmnnjnuuxhzu1jce8tbem4m05smdfwz2n2ekrvbgd2wed6dlrhull2whpku0xzv1fxaknsx1ndegxmrwptu0uxlwvhbupzytlix1jvdezsmmhkegfxqlc": "2026-12-03",
+   "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day": "2026-11-21",
+   "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": "2026-12-01",
+   "https://therecord.media/cyberattacks-uk-artificial-intelligence": "2026-11-24",
+   "https://therecord.media/doordash-data-breach-used-ai-tools": "2026-12-04",
+   "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool": "2026-11-26",
+   "https://therecord.media/ransomware-united-kingdom-ban": "2026-12-03",
+   "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns": "2026-11-24",
+   "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks": "2026-12-01",
+   "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat": "2026-12-03",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01": "2026-11-24",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02": "2026-11-24",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03": "2026-11-24",
+   "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01": "2026-12-01",
+   "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": "2026-12-05",
+   "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse": "2026-11-26",
+   "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike": "2026-12-01",
+   "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day": "2026-11-21",
+   "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse": "2026-11-24",
+   "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack": "2026-12-04",
+   "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack": "2026-11-30",
+   "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban": "2026-12-04"
+  },
+  "nvd": {
+   "CVE-2026-105416": "2026-12-01",
+   "CVE-2026-10765": "2026-11-24",
+   "CVE-2026-118124": "2026-12-04",
+   "CVE-2026-119859": "2026-12-03",
+   "CVE-2026-119860": "2026-12-03",
+   "CVE-2026-119861": "2026-12-03",
+   "CVE-2026-122179": "2026-12-04",
+   "CVE-2026-124754": "2026-11-24",
+   "CVE-2026-13137": "2026-11-24",
+   "CVE-2026-131578": "2026-11-27",
+   "CVE-2026-144228": "2026-12-03",
+   "CVE-2026-144613": "2026-12-04",
+   "CVE-2026-14569": "2026-11-24",
+   "CVE-2026-4641": "2026-11-27",
+   "CVE-2026-4642": "2026-11-27"
+  }
+ }
+}
