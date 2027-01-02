@@ -1,0 +1,145 @@
+{
+ "last_post_utc": "2027-01-02T15:15:36.782353+00:00",
+ "posted": {
+  "2026-12-19": {
+   "morning": "2026-12-19T19:02:59.570347+00:00",
+   "update": "superseded"
+  },
+  "2026-12-20": {
+   "morning": "2026-12-20T19:14:00.748648+00:00",
+   "update": "superseded"
+  },
+  "2026-12-21": {
+   "morning": "2026-12-21T17:50:34.765401+00:00",
+   "update": "superseded"
+  },
+  "2026-12-22": {
+   "morning": "2026-12-22T15:47:12.905578+00:00",
+   "update": "2026-12-22T20:46:11.346586+00:00"
+  },
+  "2026-12-23": {
+   "morning": "2026-12-23T15:42:11.620884+00:00",
+   "update": "2026-12-23T20:33:11.724116+00:00"
+  },
+  "2026-12-24": {
+   "morning": "2026-12-24T15:38:18.580932+00:00",
+   "update": "2026-12-24T20:33:08.177180+00:00"
+  },
+  "2026-12-25": {
+   "morning": "2026-12-25T15:38:22.695876+00:00",
+   "update": "2026-12-25T20:29:02.376344+00:00"
+  },
+  "2026-12-26": {
+   "morning": "2026-12-26T19:21:42.104517+00:00",
+   "update": "superseded"
+  },
+  "2026-12-27": {
+   "morning": "2026-12-27T15:16:02.052853+00:00",
+   "update": "2026-12-27T19:35:50.163539+00:00"
+  },
+  "2026-12-28": {
+   "morning": "2026-12-28T18:54:34.127715+00:00",
+   "update": "superseded"
+  },
+  "2026-12-29": {
+   "morning": "2026-12-29T16:27:11.104159+00:00",
+   "update": "superseded"
+  },
+  "2026-12-30": {
+   "morning": "2026-12-30T15:58:36.269312+00:00",
+   "update": "2026-12-30T21:11:53.801354+00:00"
+  },
+  "2026-12-31": {
+   "morning": "2026-12-31T16:18:24.047847+00:00",
+   "update": "superseded"
+  },
+  "2027-01-01": {
+   "morning": "2027-01-01T16:34:52.994885+00:00",
+   "update": "superseded"
+  },
+  "2027-01-02": {
+   "morning": "2027-01-02T15:15:36.782353+00:00"
+  }
+ },
+ "seen": {
+  "kev": {
+   "CVE-2020-15175": "2026-12-30",
+   "CVE-2026-107101": "2026-12-31",
+   "CVE-2026-107105": "2026-12-31",
+   "CVE-2026-125615": "2026-12-23",
+   "CVE-2026-13403": "2026-12-31",
+   "CVE-2026-138442": "2026-12-22",
+   "CVE-2026-139968": "2026-12-29",
+   "CVE-2026-144980": "2026-12-23",
+   "CVE-2026-145459": "2026-12-22",
+   "CVE-2026-146857": "2026-12-19",
+   "CVE-2026-146859": "2026-12-19",
+   "CVE-2026-146868": "2026-12-19",
+   "CVE-2026-146879": "2026-12-19",
+   "CVE-2026-146888": "2026-12-19",
+   "CVE-2026-149358": "2026-12-30",
+   "CVE-2026-149566": "2026-12-31",
+   "CVE-2026-152070": "2026-12-19",
+   "CVE-2026-152079": "2026-12-19",
+   "CVE-2026-152654": "2026-12-29",
+   "CVE-2026-155111": "2026-12-19",
+   "CVE-2026-155112": "2026-12-19",
+   "CVE-2026-155117": "2026-12-19",
+   "CVE-2026-155261": "2026-12-29",
+   "CVE-2026-156441": "2026-12-23",
+   "CVE-2026-156442": "2026-12-23",
+   "CVE-2026-160616": "2026-12-31",
+   "CVE-2026-160618": "2026-12-31",
+   "CVE-2026-160619": "2026-12-31",
+   "CVE-2026-160777": "2027-01-01",
+   "CVE-2026-161211": "2026-12-30",
+   "CVE-2026-52728": "2026-12-30",
+   "CVE-2026-94182": "2026-12-31"
+  },
+  "news": {
+   "https://380kv.eu": "2026-12-30",
+   "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed": "2026-12-30",
+   "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach": "2026-12-30",
+   "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "2026-12-25",
+   "https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave": "2026-12-21",
+   "https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure": "2026-12-21",
+   "https://industrialcyber.co/industrial-cyber-attacks/ot-isac-warns-exploited-carel-vulnerability-exposes-hvac-and-refrigeration-systems-to-administrative-takeover": "2027-01-02",
+   "https://industrialcyber.co/regulation-standards-and-compliance/singapore-and-eu-urge-stronger-critical-infrastructure-defenses-as-ai-accelerates-cyber-threats-operational-disruption": "2027-01-02",
+   "https://industrialcyber.co/regulation-standards-and-compliance/us-bill-to-impose-liability-on-ai-developers-for-cyberattacks-targeting-critical-infrastructure": "2027-01-02",
+   "https://japan.kfc.co.jp/news_release/8208": "2026-12-25",
+   "https://lava.security/blog/ansible-galaxy-compromise": "2026-12-28",
+   "https://lwn.net/articles/1115634": "2026-12-22",
+   "https://news.google.com/rss/articles/cbmid0fvx3lxte1jrvl0axrjt0n6serpwwo1rzzuegdou2lpvg5xsgtcmgpmrtlit1y5dhfom3rjztj4zfpkcuppyxjxdvrvqmrcqjlmnxv4r0tsstvpvzl1vxv0zwlin2pwz19tnlp6ce9jdvvhzmfolujpnjzgaxbz0gf8qvvfexfmufytwwvqrw1fatvocujhoth1oxm4wup5sxfrvezkcmhtm1zxzun2awjfvwnyog5zuvk2ykh5x3pxzle3sgptugzzajcymxriulm4tzfldxjhmknkoep4axlnzdratkt5zs1xa0tqmeuzbmh4ewndzup0d3d4dq": "2026-12-21",
+   "https://news.google.com/rss/articles/cbmiiwjbvv95cuxobhiwewzonjzvzvjwovpyu05ebezhdvrrv0fys2tdb2hatuk4zflvwgstrufwy0dvdupfz1brmwdmuwgwzdjps09sc1ywa0hnuhvoueniuhjns0pqz3qyrw5kbng2ula1ouh2zw9logdkbhzsqlvkt2rbegfqdtlfzeflb2tontrwohgwdnfpvdjybxyyq3jtakvsu1rzwvnwr05ir24ydejeze1dv0y1u0c0ltrgy2kyymw1muczelbcbkgzqufzb1hjyvrgnhfsreffdzexmhj3tfvxwfvpz2prsni0wdzbauhqwgneq0rid1jys0xjt1fla1fjz1vfzhliy3vycnlwsle": "2026-12-28",
+   "https://news.google.com/rss/articles/cbmilgfbvv95cuxqdghpmuxrdxpkdwvnb0tstkvdtdl1nhdlafjpnetnmnpuodlzzw1xtwc3uxfzywnfzy1qwjrxwu9kbjfpwutau3vvazy1nmhietznzvroqzlsrwcwqwhyvdfmys1wujryn1risvbkwnk2zevgofjzaenlrurxzzfbvhbkbfaxodq1sknmr1rmnmwwy3fnbgc": "2026-12-21",
+   "https://news.google.com/rss/articles/cbmixwfbvv95cuxowupxsmlpouzqeddlsnfymedgudlhquhuahj2dtjdmdzjdm9iu3nfodi4b0xinzvncldvnkl2s180ogrdau8ytvoxcmo5s240rhpwbhp1yxb5ajbmulbenk81ejhwahzryuxvakvsv2vddzhwsfrzs3z6tdnwrzvvttvlcjg2wtzvbed5rznlzxhrzhbumg9aythdnznste9qswp0eu81tutwoffuskpzzkp5tzrzdnnvvgd3qmhlrldiu0zluk130ghmaufvx3lxtfbxyzhvreywotvmmgzmr2lua3liche3x08xr0m2n0vjwmo2mf8wyllfuer2cdhhde1waxpxy2hyeurimmw1wmruew1rbedksgtjwlhgbtz0yudhajlmmda3rvhyww1tme5zdgjtv1mxq3rpmfptc2zduhhlvu1hmznrwjzhmezuenjrs1rdampxngppd2qzmzvxmzixuujgylqtzfrxcfl2yvc2bzr5ckc0s1zpmezfdfozbmpht3dzv1ytu1dqeme5uvvrsa": "2026-12-21",
+   "https://news.google.com/rss/articles/cbmiykfvx3lxte1oazkxstnhbxvkz3hxu2dxc1hpwl9eu1m0zeiteghoetnvsefcqnu2nfnhzfbsuffwy0h0yw1vuhhpvzfvc2vmu3rqodlceknfb2yysljtclr3a3hksnnqnvhr": "2026-12-21",
+   "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks": "2026-12-22",
+   "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "2026-12-28",
+   "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal": "2026-12-24",
+   "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe": "2026-12-23",
+   "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree": "2026-12-19"
+  },
+  "nvd": {
+   "CVE-2022-28685": "2026-12-22",
+   "CVE-2022-34821": "2026-12-19",
+   "CVE-2023-25619": "2026-12-22",
+   "CVE-2025-13790": "2026-12-19",
+   "CVE-2025-13791": "2026-12-19",
+   "CVE-2026-120387": "2026-12-22",
+   "CVE-2026-137675": "2026-12-31",
+   "CVE-2026-151209": "2026-12-30",
+   "CVE-2026-151210": "2026-12-30",
+   "CVE-2026-156610": "2026-12-23",
+   "CVE-2026-162046": "2026-12-30",
+   "CVE-2026-162125": "2026-12-30",
+   "CVE-2026-162126": "2026-12-30",
+   "CVE-2026-162127": "2026-12-30",
+   "CVE-2026-162316": "2026-12-30",
+   "CVE-2026-67441": "2026-12-22",
+   "CVE-2026-68774": "2026-12-31",
+   "CVE-2026-85112": "2026-12-31",
+   "CVE-2027-26554": "2027-01-01"
+  }
+ }
+}
